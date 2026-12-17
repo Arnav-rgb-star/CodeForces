@@ -1,0 +1,57 @@
+#include<bits/stdc++.h>
+#define int long long
+#define endl "\n"
+
+using namespace std;
+
+void solve(){
+    int n,m;
+    cin>>n>>m;
+
+    int twos=0;
+    int fives=0;
+
+    int tmp=n;
+    int prev_tmp=-1;
+    while(tmp!=0 && tmp!=prev_tmp){
+        prev_tmp=tmp;
+        if(tmp%2==0){
+            twos++;
+            tmp=tmp/2;
+        }
+        if(tmp!=0&&tmp%5==0){
+            fives++;
+            tmp=tmp/5;
+        }
+    }
+    // cout<<twos<<" "<<fives<<endl;
+    int an=1;
+    while(an<=m){
+        if(an*2<=m&&twos<fives){
+            an*=2;
+            twos++;
+        }
+        else if(an*5<=m&&fives<twos){
+            an*=5;
+            fives++;
+        }
+        else{
+            break;
+        }
+    }
+    while(an*10<=m){
+        an*=10;
+    }
+    int b=m/an;
+    an=an*b;
+    cout<<n*an<<endl;
+}
+
+int32_t main(){
+  cin.tie(0)->sync_with_stdio(0);
+  int l;
+  cin>>l;
+  while(l--){
+    solve();
+  }
+}
