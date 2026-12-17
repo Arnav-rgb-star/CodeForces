@@ -192,3 +192,4 @@
 | 190 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 17 Dec 2026 | 01:24 pm |
 | 191 | [D - Make It Round](./Codeforces/basic/D%20-%20Make%20It%20Round) | [Codeforces](https://codeforces.com/contest/1759/problem/D) | basic | 17 Dec 2026 | 01:59 pm |
 | 192 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 17 Dec 2026 | 01:59 pm |
+| 193 | [C - Finding Shapes in the Clouds](./Codeforces/basic/C%20-%20Finding%20Shapes%20in%20the%20Clouds) | [Codeforces](https://codeforces.com/contest/2292/problem/C) | basic | 17 Dec 2026 | 01:59 pm |

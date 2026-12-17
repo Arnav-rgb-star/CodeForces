@@ -1,14 +1,14 @@
 {
-  "totalSolved": 154,
+  "totalSolved": 155,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 61
+    "basic": 62
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -164,7 +164,8 @@
     "LeetCode_Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "Codeforces_D_-_Make_It_Round": true,
-    "Codeforces_D_-_Unexpected_Precipitation": true
+    "Codeforces_D_-_Unexpected_Precipitation": true,
+    "Codeforces_C_-_Finding_Shapes_in_the_Clouds": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -224,11 +225,12 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 3
+    "2026-12-17": 4
   },
   "todayProblems": [
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "D - Make It Round",
-    "D - Unexpected Precipitation"
+    "D - Unexpected Precipitation",
+    "C - Finding Shapes in the Clouds"
   ]
 }
