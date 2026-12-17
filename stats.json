@@ -1,14 +1,14 @@
 {
-  "totalSolved": 158,
+  "totalSolved": 159,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 65
+    "basic": 66
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -168,7 +168,8 @@
     "Codeforces_C_-_Finding_Shapes_in_the_Clouds": true,
     "Codeforces_B_-_Grapefruit_Juice": true,
     "Codeforces_A_-_Picnic_for_Two": true,
-    "Codeforces_B_-_Hossam_and_Friends": true
+    "Codeforces_B_-_Hossam_and_Friends": true,
+    "Codeforces_C_-_Quests": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -228,7 +229,7 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 7
+    "2026-12-17": 8
   },
   "todayProblems": [
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
@@ -237,6 +238,7 @@
     "C - Finding Shapes in the Clouds",
     "B - Grapefruit Juice",
     "A - Picnic for Two",
-    "B - Hossam and Friends"
+    "B - Hossam and Friends",
+    "C - Quests"
   ]
 }

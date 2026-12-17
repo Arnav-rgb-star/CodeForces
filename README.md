@@ -196,3 +196,4 @@
 | 194 | [B - Grapefruit Juice](./Codeforces/basic/B%20-%20Grapefruit%20Juice) | [Codeforces](https://codeforces.com/contest/2292/problem/B) | basic | 17 Dec 2026 | 01:59 pm |
 | 195 | [A - Picnic for Two](./Codeforces/basic/A%20-%20Picnic%20for%20Two) | [Codeforces](https://codeforces.com/contest/2292/problem/A) | basic | 17 Dec 2026 | 01:59 pm |
 | 196 | [B - Hossam and Friends](./Codeforces/basic/B%20-%20Hossam%20and%20Friends) | [Codeforces](https://codeforces.com/contest/1771/problem/B) | basic | 17 Dec 2026 | 01:59 pm |
+| 197 | [C - Quests](./Codeforces/basic/C%20-%20Quests) | [Codeforces](https://codeforces.com/contest/1914/problem/C) | basic | 17 Dec 2026 | 02:00 pm |
