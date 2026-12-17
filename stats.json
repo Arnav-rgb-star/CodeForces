@@ -1,12 +1,12 @@
 {
-  "totalSolved": 151,
+  "totalSolved": 152,
   "currentStreak": 1,
   "maxStreak": 19,
-  "lastSyncDate": "2026-11-13",
+  "lastSyncDate": "2026-12-17",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 61,
+    "medium": 62,
     "hard": 12,
     "basic": 59
   },
@@ -161,7 +161,8 @@
     "LeetCode_Climbing_Stairs_II": true,
     "LeetCode_Minimum_Number_of_Operations_to_Have_Distinct_Elements": true,
     "LeetCode_Minimum_Number_of_Operations_to_Make_Elements_in_Array_Distinct": true,
-    "LeetCode_Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray": true
+    "LeetCode_Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray": true,
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -220,9 +221,10 @@
     "2026-10-29": 1,
     "2026-11-07": 1,
     "2026-11-10": 4,
-    "2026-11-13": 1
+    "2026-11-13": 1,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Longest Strictly Increasing or Strictly Decreasing Subarray"
+    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
   ]
 }
