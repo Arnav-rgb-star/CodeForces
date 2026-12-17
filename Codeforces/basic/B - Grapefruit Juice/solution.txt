@@ -1,0 +1,43 @@
+#include<bits/stdc++.h>
+#define int long long
+#define endl "\n"
+
+using namespace std;
+
+void solve(){
+    int n;
+    cin>>n;
+    int k;
+    cin>>k;
+    int p;
+    cin>>p;
+
+    vector<int>a(n);
+    for(int i=0;i<n;i++)cin>>a[i];
+
+    sort(a.begin(),a.end());
+
+    int i=0;
+    int ans=0;
+    while(i<n){
+        int count=0;
+        int sum=0;
+        while(count<k&&i<n){
+            sum+=a[i++];
+            count++;
+        }
+
+        if(sum>p||count<k)ans+=sum;
+        else ans+=p;
+    }
+    cout<<ans<<endl;
+}
+
+int32_t main(){
+  cin.tie(0)->sync_with_stdio(0);
+  int l;
+  cin>>l;
+  while(l--){
+    solve();
+  }
+}
