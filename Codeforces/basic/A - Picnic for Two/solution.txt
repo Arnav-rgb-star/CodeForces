@@ -1,0 +1,42 @@
+#include<bits/stdc++.h>
+#define int long long
+#define endl "\n"
+
+using namespace std;
+
+void solve(){
+    int n,a,b;
+    cin>>n>>a>>b;
+
+    unordered_map<int,int>mp;
+    int x=0;
+
+    // cout<<a<<endl;
+
+    while(mp.find(x%n)==mp.end()){
+        mp[x%n]=1;
+        x+=a;
+    }
+    // cout<<b<<endl;
+
+    int y=0;
+    int count=0;
+    unordered_map<int,int>mp1;
+
+    while(mp1.find(y%n)==mp.end()){
+        mp1[y%n]=1;
+        y+=b;
+        if(mp[y%n])count++;
+    }
+
+    cout<<count<<endl;
+}
+
+int32_t main(){
+  cin.tie(0)->sync_with_stdio(0);
+  int l;
+  cin>>l;
+  while(l--){
+    solve();
+  }
+}

@@ -1,14 +1,14 @@
 {
-  "totalSolved": 156,
+  "totalSolved": 157,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 63
+    "basic": 64
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -166,7 +166,8 @@
     "Codeforces_D_-_Make_It_Round": true,
     "Codeforces_D_-_Unexpected_Precipitation": true,
     "Codeforces_C_-_Finding_Shapes_in_the_Clouds": true,
-    "Codeforces_B_-_Grapefruit_Juice": true
+    "Codeforces_B_-_Grapefruit_Juice": true,
+    "Codeforces_A_-_Picnic_for_Two": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -226,13 +227,14 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 5
+    "2026-12-17": 6
   },
   "todayProblems": [
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "D - Make It Round",
     "D - Unexpected Precipitation",
     "C - Finding Shapes in the Clouds",
-    "B - Grapefruit Juice"
+    "B - Grapefruit Juice",
+    "A - Picnic for Two"
   ]
 }

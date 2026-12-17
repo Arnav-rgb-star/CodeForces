@@ -194,3 +194,4 @@
 | 192 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 17 Dec 2026 | 01:59 pm |
 | 193 | [C - Finding Shapes in the Clouds](./Codeforces/basic/C%20-%20Finding%20Shapes%20in%20the%20Clouds) | [Codeforces](https://codeforces.com/contest/2292/problem/C) | basic | 17 Dec 2026 | 01:59 pm |
 | 194 | [B - Grapefruit Juice](./Codeforces/basic/B%20-%20Grapefruit%20Juice) | [Codeforces](https://codeforces.com/contest/2292/problem/B) | basic | 17 Dec 2026 | 01:59 pm |
+| 195 | [A - Picnic for Two](./Codeforces/basic/A%20-%20Picnic%20for%20Two) | [Codeforces](https://codeforces.com/contest/2292/problem/A) | basic | 17 Dec 2026 | 01:59 pm |
