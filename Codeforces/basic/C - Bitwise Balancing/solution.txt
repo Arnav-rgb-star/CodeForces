@@ -1,0 +1,29 @@
+import java.util.*;
+import java.io.*;
+
+public class bitwiseBalancing{
+
+    public static void main(String[] args)throws IOException{
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+        int t = Integer.parseInt(br.readLine());
+        StringBuilder ans = new StringBuilder();
+
+        while(t-->0){
+
+            StringTokenizer st = new StringTokenizer(br.readLine());
+
+            long b =Long.parseLong(st.nextToken());
+            long c =Long.parseLong(st.nextToken());
+            long d =Long.parseLong(st.nextToken());
+
+            long a = b^d;
+
+            if((a|b) - (a &c)==d) ans.append(a).append("\n");
+            else ans.append("-1\n");
+        }
+
+        System.out.print(ans);
+    }
+}

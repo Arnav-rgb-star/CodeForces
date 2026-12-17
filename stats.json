@@ -1,14 +1,14 @@
 {
-  "totalSolved": 160,
+  "totalSolved": 161,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 67
+    "basic": 68
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -170,7 +170,8 @@
     "Codeforces_A_-_Picnic_for_Two": true,
     "Codeforces_B_-_Hossam_and_Friends": true,
     "Codeforces_C_-_Quests": true,
-    "Codeforces_B_-_Reverse_String": true
+    "Codeforces_B_-_Reverse_String": true,
+    "Codeforces_C_-_Bitwise_Balancing": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -230,7 +231,7 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 9
+    "2026-12-17": 10
   },
   "todayProblems": [
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
@@ -241,6 +242,7 @@
     "A - Picnic for Two",
     "B - Hossam and Friends",
     "C - Quests",
-    "B - Reverse String"
+    "B - Reverse String",
+    "C - Bitwise Balancing"
   ]
 }
