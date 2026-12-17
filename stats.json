@@ -1,14 +1,14 @@
 {
-  "totalSolved": 153,
+  "totalSolved": 154,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 60
+    "basic": 61
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -163,7 +163,8 @@
     "LeetCode_Minimum_Number_of_Operations_to_Make_Elements_in_Array_Distinct": true,
     "LeetCode_Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
-    "Codeforces_D_-_Make_It_Round": true
+    "Codeforces_D_-_Make_It_Round": true,
+    "Codeforces_D_-_Unexpected_Precipitation": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -223,10 +224,11 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 2
+    "2026-12-17": 3
   },
   "todayProblems": [
     "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "D - Make It Round"
+    "D - Make It Round",
+    "D - Unexpected Precipitation"
   ]
 }
