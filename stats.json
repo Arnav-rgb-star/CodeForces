@@ -1,14 +1,14 @@
 {
-  "totalSolved": 161,
-  "currentStreak": 1,
+  "totalSolved": 162,
+  "currentStreak": 2,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-17",
-  "todayCount": 10,
+  "lastSyncDate": "2026-12-18",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 19,
     "medium": 62,
     "hard": 12,
-    "basic": 68
+    "basic": 69
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -171,7 +171,8 @@
     "Codeforces_B_-_Hossam_and_Friends": true,
     "Codeforces_C_-_Quests": true,
     "Codeforces_B_-_Reverse_String": true,
-    "Codeforces_C_-_Bitwise_Balancing": true
+    "Codeforces_C_-_Bitwise_Balancing": true,
+    "Codeforces_698A_-_Vacations": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -231,18 +232,10 @@
     "2026-11-07": 1,
     "2026-11-10": 4,
     "2026-11-13": 1,
-    "2026-12-17": 10
+    "2026-12-17": 10,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "D - Make It Round",
-    "D - Unexpected Precipitation",
-    "C - Finding Shapes in the Clouds",
-    "B - Grapefruit Juice",
-    "A - Picnic for Two",
-    "B - Hossam and Friends",
-    "C - Quests",
-    "B - Reverse String",
-    "C - Bitwise Balancing"
+    "698A - Vacations"
   ]
 }
