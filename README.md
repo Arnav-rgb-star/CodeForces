@@ -200,3 +200,4 @@
 | 198 | [B - Reverse String](./Codeforces/basic/B%20-%20Reverse%20String) | [Codeforces](https://codeforces.com/contest/1553/problem/B) | basic | 17 Dec 2026 | 05:12 pm |
 | 199 | [C - Bitwise Balancing](./Codeforces/basic/C%20-%20Bitwise%20Balancing) | [Codeforces](https://codeforces.com/contest/2020/problem/C) | basic | 17 Dec 2026 | 05:36 pm |
 | 200 | [698A - Vacations](./Codeforces/basic/698A%20-%20Vacations) | [Codeforces](https://codeforces.com/problemset/problem/698/A) | basic | 18 Dec 2026 | 12:37 pm |
+| 201 | [Number of Provinces](./LeetCode/Medium/Number%20of%20Provinces) | [LeetCode](https://leetcode.com/problems/number-of-provinces/) | Medium | 18 Dec 2026 | 06:11 pm |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 162,
+  "totalSolved": 163,
   "currentStreak": 2,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 19,
-    "medium": 62,
+    "medium": 63,
     "hard": 12,
     "basic": 69
   },
@@ -172,7 +172,8 @@
     "Codeforces_C_-_Quests": true,
     "Codeforces_B_-_Reverse_String": true,
     "Codeforces_C_-_Bitwise_Balancing": true,
-    "Codeforces_698A_-_Vacations": true
+    "Codeforces_698A_-_Vacations": true,
+    "LeetCode_Number_of_Provinces": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -233,9 +234,10 @@
     "2026-11-10": 4,
     "2026-11-13": 1,
     "2026-12-17": 10,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "todayProblems": [
-    "698A - Vacations"
+    "698A - Vacations",
+    "Number of Provinces"
   ]
 }
