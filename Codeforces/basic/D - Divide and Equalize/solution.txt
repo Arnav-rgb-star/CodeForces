@@ -1,0 +1,40 @@
+#include<bits/stdc++.h>
+using namespace std;
+#pragma GCC optimize ("O3")
+#define ll long long
+#define nl endl
+ 
+bool cmp(pair<ll,ll>& a,pair<ll,ll>& b){
+    return (a.second < b.second);
+}
+ 
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    cin >> t;
+    while(t--){
+        int n;
+        cin >> n;
+        vector<int> a(n);
+        for(int i=0;i<n;i++) cin >> a[i];
+        map<int,int> mpp;
+        for(int i=0;i<n;i++){
+            for(int j=2;j*j<=a[i];j++){
+                while(a[i]%j == 0){
+                    mpp[j]++;
+                    a[i] /= j;
+                }
+            }
+            if(a[i] > 1) mpp[a[i]] ++;
+        }
+        bool flg = true;
+        for(auto it : mpp){
+            if(it.second%n != 0) flg = false;
+        }
+        if(flg) cout << "YES" << nl;
+        else cout << "NO" << nl;
+    }
+    
+    return 0;
+}
