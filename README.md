@@ -201,3 +201,4 @@
 | 199 | [C - Bitwise Balancing](./Codeforces/basic/C%20-%20Bitwise%20Balancing) | [Codeforces](https://codeforces.com/contest/2020/problem/C) | basic | 17 Dec 2026 | 05:36 pm |
 | 200 | [698A - Vacations](./Codeforces/basic/698A%20-%20Vacations) | [Codeforces](https://codeforces.com/problemset/problem/698/A) | basic | 18 Dec 2026 | 12:37 pm |
 | 201 | [Number of Provinces](./LeetCode/Medium/Number%20of%20Provinces) | [LeetCode](https://leetcode.com/problems/number-of-provinces/) | Medium | 18 Dec 2026 | 06:11 pm |
+| 202 | [455A - Boredom](./Codeforces/basic/455A%20-%20Boredom) | [Codeforces](https://codeforces.com/problemset/problem/455/A) | basic | 19 Dec 2026 | 01:03 pm |

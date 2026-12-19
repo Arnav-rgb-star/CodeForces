@@ -1,0 +1,42 @@
+
+import java.io.*;
+import java.util.*;
+public class boredom{
+    static long freq[];
+    static int max=0;
+    static long dp[];
+
+    static long f(int i){
+        if(i>max) return 0;
+
+        if(dp[i]!=-1) return dp[i];
+        long take=0;
+        long notTake = 0;
+
+        take = i*freq[i] + f(i+2);
+        notTake = f(i+1);
+        return dp[i] = Math.max(take,notTake);
+    }
+    public static void main(String[] args)throws IOException {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+        int n = Integer.parseInt(br.readLine());
+        
+        StringTokenizer st = new StringTokenizer(br.readLine());
+        int a[]=new int[n];
+
+        freq = new long[100001];
+        
+
+        for(int i=0;i<n;i++){
+            a[i]=Integer.parseInt(st.nextToken());
+            freq[a[i]]++;
+            max = Math.max(max,a[i]);
+        }
+        dp = new long[max+1];
+
+        Arrays.fill(dp,-1);
+
+        System.out.println(f(1));
+    }
+}
