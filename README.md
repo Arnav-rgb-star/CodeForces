@@ -205,3 +205,4 @@
 | 203 | [D - Divide and Equalize](./Codeforces/basic/D%20-%20Divide%20and%20Equalize) | [Codeforces](https://codeforces.com/contest/1881/problem/D) | basic | 19 Dec 2026 | 07:23 pm |
 | 204 | [Number of Islands](./LeetCode/Medium/Number%20of%20Islands) | [LeetCode](https://leetcode.com/problems/number-of-islands/) | Medium | 19 Dec 2026 | 09:59 pm |
 | 205 | [Flood Fill](./LeetCode/Easy/Flood%20Fill) | [LeetCode](https://leetcode.com/problems/flood-fill/) | Easy | 19 Dec 2026 | 10:08 pm |
+| 206 | [Flood fill Algorithm](./GeeksForGeeks/Medium/Flood%20fill%20Algorithm) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | 19 Dec 2026 | 10:09 pm |
