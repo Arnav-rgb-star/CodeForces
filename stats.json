@@ -1,14 +1,14 @@
 {
-  "totalSolved": 173,
+  "totalSolved": 174,
   "currentStreak": 4,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 20,
     "medium": 66,
     "hard": 12,
-    "basic": 75
+    "basic": 76
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -183,7 +183,8 @@
     "Codeforces_500A_-_New_Year_Transportation": true,
     "Codeforces_B_-_Network_Topology": true,
     "LeetCode_Number_of_Enclaves": true,
-    "Codeforces_F_-_Yet_Another_Problem_About_Pairs_Satisfying_an_Inequality": true
+    "Codeforces_F_-_Yet_Another_Problem_About_Pairs_Satisfying_an_Inequality": true,
+    "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -246,13 +247,14 @@
     "2026-12-17": 10,
     "2026-12-18": 2,
     "2026-12-19": 5,
-    "2026-12-20": 5
+    "2026-12-20": 6
   },
   "todayProblems": [
     "E - The Lakes",
     "500A - New Year Transportation",
     "B - Network Topology",
     "Number of Enclaves",
-    "F - Yet Another Problem About Pairs Satisfying an Inequality"
+    "F - Yet Another Problem About Pairs Satisfying an Inequality",
+    "D - Lunar New Year and a Wander"
   ]
 }

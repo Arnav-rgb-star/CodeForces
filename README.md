@@ -211,3 +211,4 @@
 | 209 | [B - Network Topology](./Codeforces/basic/B%20-%20Network%20Topology) | [Codeforces](https://codeforces.com/contest/292/problem/B) | basic | 20 Dec 2026 | 12:27 pm |
 | 210 | [Number of Enclaves](./LeetCode/Medium/Number%20of%20Enclaves) | [LeetCode](https://leetcode.com/problems/number-of-enclaves/) | Medium | 20 Dec 2026 | 03:40 pm |
 | 211 | [F - Yet Another Problem About Pairs Satisfying an Inequality](./Codeforces/basic/F%20-%20Yet%20Another%20Problem%20About%20Pairs%20Satisfying%20an%20Inequality) | [Codeforces](https://codeforces.com/contest/1703/problem/F) | basic | 20 Dec 2026 | 09:27 pm |
+| 212 | [D - Lunar New Year and a Wander](./Codeforces/basic/D%20-%20Lunar%20New%20Year%20and%20a%20Wander) | [Codeforces](https://codeforces.com/contest/1106/problem/D) | basic | 20 Dec 2026 | 09:35 pm |
