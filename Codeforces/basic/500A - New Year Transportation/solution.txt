@@ -1,0 +1,38 @@
+import java.io.*;
+import java.util.*;
+
+public class newYear{
+
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringTokenizer st = new StringTokenizer(br.readLine());
+
+        int n = Integer.parseInt(st.nextToken());
+        int t = Integer.parseInt(st.nextToken());
+
+        boolean can = false;
+
+        int a[] = new int[n];
+        st = new StringTokenizer(br.readLine());
+
+        for(int i=1;i<n;i++) a[i] = Integer.parseInt(st.nextToken());
+
+        int next=1;
+
+        while(next<n){
+
+            if(next==t){
+                can=true;
+                break;
+            }
+            next = next+a[next];
+        }
+
+        if(next==t) can=true;
+            
+        if(can) System.out.println("YES");
+        else System.out.println("NO");
+
+    }
+}

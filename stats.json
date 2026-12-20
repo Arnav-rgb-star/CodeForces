@@ -1,14 +1,14 @@
 {
-  "totalSolved": 169,
+  "totalSolved": 170,
   "currentStreak": 4,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 20,
     "medium": 65,
     "hard": 12,
-    "basic": 72
+    "basic": 73
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -179,7 +179,8 @@
     "LeetCode_Number_of_Islands": true,
     "LeetCode_Flood_Fill": true,
     "GeeksForGeeks_Flood_fill_Algorithm": true,
-    "Codeforces_E_-_The_Lakes": true
+    "Codeforces_E_-_The_Lakes": true,
+    "Codeforces_500A_-_New_Year_Transportation": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -242,9 +243,10 @@
     "2026-12-17": 10,
     "2026-12-18": 2,
     "2026-12-19": 5,
-    "2026-12-20": 1
+    "2026-12-20": 2
   },
   "todayProblems": [
-    "E - The Lakes"
+    "E - The Lakes",
+    "500A - New Year Transportation"
   ]
 }
