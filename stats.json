@@ -1,12 +1,12 @@
 {
-  "totalSolved": 171,
+  "totalSolved": 172,
   "currentStreak": 4,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 65,
+    "medium": 66,
     "hard": 12,
     "basic": 74
   },
@@ -181,7 +181,8 @@
     "GeeksForGeeks_Flood_fill_Algorithm": true,
     "Codeforces_E_-_The_Lakes": true,
     "Codeforces_500A_-_New_Year_Transportation": true,
-    "Codeforces_B_-_Network_Topology": true
+    "Codeforces_B_-_Network_Topology": true,
+    "LeetCode_Number_of_Enclaves": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -244,11 +245,12 @@
     "2026-12-17": 10,
     "2026-12-18": 2,
     "2026-12-19": 5,
-    "2026-12-20": 3
+    "2026-12-20": 4
   },
   "todayProblems": [
     "E - The Lakes",
     "500A - New Year Transportation",
-    "B - Network Topology"
+    "B - Network Topology",
+    "Number of Enclaves"
   ]
 }
