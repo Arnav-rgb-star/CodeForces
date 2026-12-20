@@ -208,3 +208,4 @@
 | 206 | [Flood fill Algorithm](./GeeksForGeeks/Medium/Flood%20fill%20Algorithm) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | 19 Dec 2026 | 10:09 pm |
 | 207 | [E - The Lakes](./Codeforces/basic/E%20-%20The%20Lakes) | [Codeforces](https://codeforces.com/contest/1829/problem/E) | basic | 20 Dec 2026 | 12:44 am |
 | 208 | [500A - New Year Transportation](./Codeforces/basic/500A%20-%20New%20Year%20Transportation) | [Codeforces](https://codeforces.com/problemset/problem/500/A) | basic | 20 Dec 2026 | 11:40 am |
+| 209 | [B - Network Topology](./Codeforces/basic/B%20-%20Network%20Topology) | [Codeforces](https://codeforces.com/contest/292/problem/B) | basic | 20 Dec 2026 | 12:27 pm |

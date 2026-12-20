@@ -1,14 +1,14 @@
 {
-  "totalSolved": 170,
+  "totalSolved": 171,
   "currentStreak": 4,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 20,
     "medium": 65,
     "hard": 12,
-    "basic": 73
+    "basic": 74
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -180,7 +180,8 @@
     "LeetCode_Flood_Fill": true,
     "GeeksForGeeks_Flood_fill_Algorithm": true,
     "Codeforces_E_-_The_Lakes": true,
-    "Codeforces_500A_-_New_Year_Transportation": true
+    "Codeforces_500A_-_New_Year_Transportation": true,
+    "Codeforces_B_-_Network_Topology": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -243,10 +244,11 @@
     "2026-12-17": 10,
     "2026-12-18": 2,
     "2026-12-19": 5,
-    "2026-12-20": 2
+    "2026-12-20": 3
   },
   "todayProblems": [
     "E - The Lakes",
-    "500A - New Year Transportation"
+    "500A - New Year Transportation",
+    "B - Network Topology"
   ]
 }
