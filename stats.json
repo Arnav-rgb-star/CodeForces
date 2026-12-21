@@ -1,14 +1,14 @@
 {
-  "totalSolved": 175,
+  "totalSolved": 176,
   "currentStreak": 5,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 20,
     "medium": 66,
     "hard": 12,
-    "basic": 77
+    "basic": 78
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -185,7 +185,8 @@
     "LeetCode_Number_of_Enclaves": true,
     "Codeforces_F_-_Yet_Another_Problem_About_Pairs_Satisfying_an_Inequality": true,
     "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true,
-    "Codeforces_D_-_Absolute_Cinema": true
+    "Codeforces_D_-_Absolute_Cinema": true,
+    "Codeforces_C_-_Poisoned_Dagger": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -249,9 +250,10 @@
     "2026-12-18": 2,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "todayProblems": [
-    "D - Absolute Cinema"
+    "D - Absolute Cinema",
+    "C - Poisoned Dagger"
   ]
 }
