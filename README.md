@@ -215,3 +215,4 @@
 | 213 | [D - Absolute Cinema](./Codeforces/basic/D%20-%20Absolute%20Cinema) | [Codeforces](https://codeforces.com/contest/2195/problem/D) | basic | 21 Dec 2026 | 11:35 am |
 | 214 | [C - Poisoned Dagger](./Codeforces/basic/C%20-%20Poisoned%20Dagger) | [Codeforces](https://codeforces.com/contest/1613/problem/C) | basic | 21 Dec 2026 | 12:03 pm |
 | 215 | [B - Absent Remainder](./Codeforces/basic/B%20-%20Absent%20Remainder) | [Codeforces](https://codeforces.com/contest/1613/problem/B) | basic | 21 Dec 2026 | 12:33 pm |
+| 216 | [2086C - Disappearing Permutation](./Codeforces/basic/2086C%20-%20Disappearing%20Permutation) | [Codeforces](https://codeforces.com/problemset/problem/2086/C) | basic | 21 Dec 2026 | 05:07 pm |

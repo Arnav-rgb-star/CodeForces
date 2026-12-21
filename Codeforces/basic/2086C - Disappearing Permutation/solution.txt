@@ -1,0 +1,46 @@
+import java.io.*;
+import java.util.*;
+
+public class disPr{
+
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+            int n = Integer.parseInt(br.readLine());
+
+            int a[] = new int[n+1];
+            int d[] = new int[n+1];
+
+            boolean v[] = new boolean[n+1];
+
+            StringTokenizer st = new StringTokenizer(br.readLine());
+
+            for(int i=1;i<=n;i++) a[i] = Integer.parseInt(st.nextToken());
+
+            st = new StringTokenizer(br.readLine());
+            for(int i=1;i<=n;i++) d[i] = Integer.parseInt(st.nextToken());
+
+            int ans=0;
+            for(int i=1;i<=n;i++){
+                int u = d[i];
+
+                while(!v[u]){
+                    int next = a[u];
+                    v[u] = true;
+                    ++ans;
+
+                    u = next;
+                }
+                sb.append(ans + " ");
+            }
+            sb.append("\n");
+        }
+ 
+        System.out.println(sb);
+    }
+}

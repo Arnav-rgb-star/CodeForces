@@ -1,14 +1,14 @@
 {
-  "totalSolved": 177,
+  "totalSolved": 178,
   "currentStreak": 5,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 20,
     "medium": 66,
     "hard": 12,
-    "basic": 79
+    "basic": 80
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -187,7 +187,8 @@
     "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true,
     "Codeforces_D_-_Absolute_Cinema": true,
     "Codeforces_C_-_Poisoned_Dagger": true,
-    "Codeforces_B_-_Absent_Remainder": true
+    "Codeforces_B_-_Absent_Remainder": true,
+    "Codeforces_2086C_-_Disappearing_Permutation": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -251,11 +252,12 @@
     "2026-12-18": 2,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 3
+    "2026-12-21": 4
   },
   "todayProblems": [
     "D - Absolute Cinema",
     "C - Poisoned Dagger",
-    "B - Absent Remainder"
+    "B - Absent Remainder",
+    "2086C - Disappearing Permutation"
   ]
 }
