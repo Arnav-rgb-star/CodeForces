@@ -1,14 +1,14 @@
 {
-  "totalSolved": 176,
+  "totalSolved": 177,
   "currentStreak": 5,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 20,
     "medium": 66,
     "hard": 12,
-    "basic": 78
+    "basic": 79
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -186,7 +186,8 @@
     "Codeforces_F_-_Yet_Another_Problem_About_Pairs_Satisfying_an_Inequality": true,
     "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true,
     "Codeforces_D_-_Absolute_Cinema": true,
-    "Codeforces_C_-_Poisoned_Dagger": true
+    "Codeforces_C_-_Poisoned_Dagger": true,
+    "Codeforces_B_-_Absent_Remainder": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -250,10 +251,11 @@
     "2026-12-18": 2,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 2
+    "2026-12-21": 3
   },
   "todayProblems": [
     "D - Absolute Cinema",
-    "C - Poisoned Dagger"
+    "C - Poisoned Dagger",
+    "B - Absent Remainder"
   ]
 }
