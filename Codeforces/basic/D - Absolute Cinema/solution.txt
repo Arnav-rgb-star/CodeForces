@@ -1,0 +1,52 @@
+#include<bits/stdc++.h>
+using namespace std;
+#pragma GCC optimize ("O3")
+#define ll long long
+#define nl endl
+ 
+bool cmp(pair<ll,ll>& a,pair<ll,ll>& b){
+    return (a.second < b.second);
+}
+
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    cin >> t;
+    while(t--){
+        int n;
+        cin >> n;
+        vector<ll> f(n);
+        for(int i=0;i<n;i++){
+            cin >> f[i];
+        }
+        vector<ll> a(n);
+        for(int i=1;i<n-1;i++){
+            ll diff1 = (f[i-1]-f[i]);
+            ll diff2 = (f[i]-f[i+1]);
+            ll final = (diff1-diff2)/2;
+            a[i] = final;
+        }
+        // to find 1st one 
+        ll coeff = 1;
+        ll sum = 0;
+        for(int i=1;i<n-1;i++){
+            sum += (coeff*a[i]);
+            coeff ++;
+        }
+        a[n-1] = (f[0]-sum)/(n-1);
+        sum = 0;
+        coeff = n-2;
+        for(int i=1;i<n-1;i++){
+            sum += (coeff*a[i]);
+            coeff --;
+        }
+        a[0] = (f[n-1]-sum)/(n-1);
+        for(int i=0;i<n;i++){
+            cout << a[i] << " ";
+        }
+        cout << nl;
+    }
+    
+    return 0;
+}

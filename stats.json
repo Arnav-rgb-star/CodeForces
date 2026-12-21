@@ -1,14 +1,14 @@
 {
-  "totalSolved": 174,
-  "currentStreak": 4,
+  "totalSolved": 175,
+  "currentStreak": 5,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-20",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-21",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 20,
     "medium": 66,
     "hard": 12,
-    "basic": 76
+    "basic": 77
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -184,7 +184,8 @@
     "Codeforces_B_-_Network_Topology": true,
     "LeetCode_Number_of_Enclaves": true,
     "Codeforces_F_-_Yet_Another_Problem_About_Pairs_Satisfying_an_Inequality": true,
-    "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true
+    "Codeforces_D_-_Lunar_New_Year_and_a_Wander": true,
+    "Codeforces_D_-_Absolute_Cinema": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -247,14 +248,10 @@
     "2026-12-17": 10,
     "2026-12-18": 2,
     "2026-12-19": 5,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-21": 1
   },
   "todayProblems": [
-    "E - The Lakes",
-    "500A - New Year Transportation",
-    "B - Network Topology",
-    "Number of Enclaves",
-    "F - Yet Another Problem About Pairs Satisfying an Inequality",
-    "D - Lunar New Year and a Wander"
+    "D - Absolute Cinema"
   ]
 }
