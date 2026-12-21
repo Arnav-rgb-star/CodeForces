@@ -1,12 +1,12 @@
 {
-  "totalSolved": 179,
+  "totalSolved": 180,
   "currentStreak": 5,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 66,
+    "medium": 67,
     "hard": 12,
     "basic": 81
   },
@@ -189,7 +189,8 @@
     "Codeforces_C_-_Poisoned_Dagger": true,
     "Codeforces_B_-_Absent_Remainder": true,
     "Codeforces_2086C_-_Disappearing_Permutation": true,
-    "Codeforces_977E_-_Cyclic_Components": true
+    "Codeforces_977E_-_Cyclic_Components": true,
+    "LeetCode_Rotting_Oranges": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -253,13 +254,14 @@
     "2026-12-18": 2,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 5
+    "2026-12-21": 6
   },
   "todayProblems": [
     "D - Absolute Cinema",
     "C - Poisoned Dagger",
     "B - Absent Remainder",
     "2086C - Disappearing Permutation",
-    "977E - Cyclic Components"
+    "977E - Cyclic Components",
+    "Rotting Oranges"
   ]
 }
