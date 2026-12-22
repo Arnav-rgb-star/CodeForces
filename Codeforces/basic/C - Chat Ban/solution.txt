@@ -1,0 +1,48 @@
+#include<bits/stdc++.h>
+using namespace std;
+#pragma GCC optimize ("O3")
+#define ll long long
+#define nl endl
+ 
+bool cmp(pair<ll,ll>& a,pair<ll,ll>& b){
+    return (a.second < b.second);
+}
+
+bool check(ll k,ll x,ll t){
+    ll passed ;
+    if(t <= k){
+        passed = (t*(t+1))/2;
+    }else {
+        ll remaining = 2*k-1-t;
+        passed = k*k - (remaining*(remaining+1))/2;
+    }
+    if(passed >= x) return true;
+    else return false;
+}
+
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    cin >> t;
+    while(t--){
+        ll k,x;
+        cin >> k >> x;
+        ll ans = 0;
+        if(x >= k*k){
+            ans = 2*k-1;
+        }else{
+            ll low = 0,high = 2*k-1;
+            while(low<=high){
+                ll mid = low+(high-low)/2;
+                if(check(k,x,mid)){
+                    ans = mid;
+                    high = mid-1;
+                }else low = mid+1;
+            }
+        }
+        cout << ans << nl;
+    }
+    
+    return 0;
+}
