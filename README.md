@@ -221,3 +221,4 @@
 | 219 | [C - Chat Ban](./Codeforces/basic/C%20-%20Chat%20Ban) | [Codeforces](https://codeforces.com/contest/1612/problem/C) | basic | 22 Dec 2026 | 12:13 pm |
 | 220 | [1742G - Orray](./Codeforces/basic/1742G%20-%20Orray) | [Codeforces](https://codeforces.com/problemset/problem/1742/G) | basic | 22 Dec 2026 | 01:26 pm |
 | 221 | [01 Matrix](./LeetCode/Medium/01%20Matrix) | [LeetCode](https://leetcode.com/problems/01-matrix/) | Medium | 23 Dec 2026 | 12:12 pm |
+| 222 | [Distance of Nearest 1 in Grid](./GeeksForGeeks/Medium/Distance%20of%20Nearest%201%20in%20Grid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1) | Medium | 23 Dec 2026 | 12:21 pm |
