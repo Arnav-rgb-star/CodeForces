@@ -220,3 +220,4 @@
 | 218 | [Rotting Oranges](./LeetCode/Medium/Rotting%20Oranges) | [LeetCode](https://leetcode.com/problems/rotting-oranges/) | Medium | 21 Dec 2026 | 10:52 pm |
 | 219 | [C - Chat Ban](./Codeforces/basic/C%20-%20Chat%20Ban) | [Codeforces](https://codeforces.com/contest/1612/problem/C) | basic | 22 Dec 2026 | 12:13 pm |
 | 220 | [1742G - Orray](./Codeforces/basic/1742G%20-%20Orray) | [Codeforces](https://codeforces.com/problemset/problem/1742/G) | basic | 22 Dec 2026 | 01:26 pm |
+| 221 | [01 Matrix](./LeetCode/Medium/01%20Matrix) | [LeetCode](https://leetcode.com/problems/01-matrix/) | Medium | 23 Dec 2026 | 12:12 pm |
