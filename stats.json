@@ -1,12 +1,12 @@
 {
-  "totalSolved": 186,
+  "totalSolved": 187,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-25",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 70,
+    "medium": 71,
     "hard": 12,
     "basic": 84
   },
@@ -196,7 +196,8 @@
     "LeetCode_01_Matrix": true,
     "GeeksForGeeks_Distance_of_Nearest_1_in_Grid": true,
     "LeetCode_Surrounded_Regions": true,
-    "Codeforces_E_-_Price_Maximization": true
+    "Codeforces_E_-_Price_Maximization": true,
+    "LeetCode_Is_Graph_Bipartite?": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -263,9 +264,10 @@
     "2026-12-21": 6,
     "2026-12-22": 2,
     "2026-12-23": 3,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "todayProblems": [
-    "E - Price Maximization"
+    "E - Price Maximization",
+    "Is Graph Bipartite?"
   ]
 }

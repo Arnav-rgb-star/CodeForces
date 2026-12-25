@@ -224,3 +224,4 @@
 | 222 | [Distance of Nearest 1 in Grid](./GeeksForGeeks/Medium/Distance%20of%20Nearest%201%20in%20Grid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1) | Medium | 23 Dec 2026 | 12:21 pm |
 | 223 | [Surrounded Regions](./LeetCode/Medium/Surrounded%20Regions) | [LeetCode](https://leetcode.com/problems/surrounded-regions/) | Medium | 23 Dec 2026 | 12:45 pm |
 | 224 | [E - Price Maximization](./Codeforces/basic/E%20-%20Price%20Maximization) | [Codeforces](https://codeforces.com/contest/1690/problem/E) | basic | 25 Dec 2026 | 01:17 pm |
+| 225 | [Is Graph Bipartite?](./LeetCode/Medium/Is%20Graph%20Bipartite%3F) | [LeetCode](https://leetcode.com/problems/is-graph-bipartite/) | Medium | 25 Dec 2026 | 05:09 pm |
