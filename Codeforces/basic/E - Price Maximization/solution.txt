@@ -1,0 +1,59 @@
+import java.io.*;
+import java.util.*;
+
+public class priceMax{
+
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+            StringTokenizer st = new StringTokenizer(br.readLine());
+            int n = Integer.parseInt(st.nextToken());
+            int k = Integer.parseInt(st.nextToken());
+
+            int a[] = new int[n];
+            
+            long ans=0;
+
+            TreeMap<Integer,Integer> tree = new TreeMap<>();
+            st = new StringTokenizer(br.readLine());
+
+            for(int i=0;i<n;i++){
+                a[i] = Integer.parseInt(st.nextToken());
+                ans+=a[i]/k; 
+                a[i]%=k;     
+                tree.put(a[i],tree.getOrDefault(a[i],0)+1);
+            }
+            Arrays.sort(a);
+
+            for(int i=n-1;i>=0;i--){
+                if(tree.containsKey(a[i])){
+                    int min = k - (a[i]%k);
+
+                    int freq = tree.get(a[i]);
+
+                    if(freq==1) tree.remove(a[i]);
+                    else tree.put(a[i],freq-1);
+
+                    Integer req = tree.ceilingKey(min);
+                    
+                    if(req==null) req = tree.ceilingKey(0);
+                    int freq1 = tree.get(req);
+
+                    if(freq1==1) tree.remove(req);
+                    else tree.put(req,freq1-1);
+
+                    ans+= (req+a[i])/k;
+                }
+            }
+
+            sb.append(ans).append("\n");
+        }
+ 
+        System.out.println(sb);
+    }
+}

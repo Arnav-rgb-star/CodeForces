@@ -1,14 +1,14 @@
 {
-  "totalSolved": 185,
-  "currentStreak": 7,
+  "totalSolved": 186,
+  "currentStreak": 1,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-23",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-25",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 20,
     "medium": 70,
     "hard": 12,
-    "basic": 83
+    "basic": 84
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -195,7 +195,8 @@
     "Codeforces_1742G_-_Orray": true,
     "LeetCode_01_Matrix": true,
     "GeeksForGeeks_Distance_of_Nearest_1_in_Grid": true,
-    "LeetCode_Surrounded_Regions": true
+    "LeetCode_Surrounded_Regions": true,
+    "Codeforces_E_-_Price_Maximization": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -261,11 +262,10 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 2,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-25": 1
   },
   "todayProblems": [
-    "01 Matrix",
-    "Distance of Nearest 1 in Grid",
-    "Surrounded Regions"
+    "E - Price Maximization"
   ]
 }
