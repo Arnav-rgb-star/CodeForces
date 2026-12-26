@@ -225,3 +225,4 @@
 | 223 | [Surrounded Regions](./LeetCode/Medium/Surrounded%20Regions) | [LeetCode](https://leetcode.com/problems/surrounded-regions/) | Medium | 23 Dec 2026 | 12:45 pm |
 | 224 | [E - Price Maximization](./Codeforces/basic/E%20-%20Price%20Maximization) | [Codeforces](https://codeforces.com/contest/1690/problem/E) | basic | 25 Dec 2026 | 01:17 pm |
 | 225 | [Is Graph Bipartite?](./LeetCode/Medium/Is%20Graph%20Bipartite%3F) | [LeetCode](https://leetcode.com/problems/is-graph-bipartite/) | Medium | 25 Dec 2026 | 05:09 pm |
+| 226 | [1673C - Palindrome Basis](./Codeforces/basic/1673C%20-%20Palindrome%20Basis) | [Codeforces](https://codeforces.com/problemset/problem/1673/C) | basic | 26 Dec 2026 | 12:13 pm |

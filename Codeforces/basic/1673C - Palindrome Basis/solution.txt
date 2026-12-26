@@ -1,0 +1,64 @@
+import java.io.*;
+import java.util.*;
+
+public class palindromeBasis{
+
+    static long[][] dp;
+    static long mod = 1000000007;
+
+    static boolean isPalindrome(int n){
+        int temp = n;
+        int r=0;
+
+        while(temp > 0){
+
+            int d= temp%10;
+            r = r*10 + d;
+            temp /= 10;
+        }
+        return r == n;
+    }
+    static long f(int i,int target,ArrayList<Integer> pal){
+
+        if(target== 0) return 1;
+
+        if(i==pal.size()) return 0;
+
+        if (dp[i][target]!=-1) return dp[i][target];
+        
+        long take = 0;
+
+        if (pal.get(i) <= target) take = f(i,target - pal.get(i),pal);
+        long notTake = f(i+1,target,pal);
+
+        return dp[i][target]=(take+ notTake)%mod;
+    }
+
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        ArrayList<Integer> pal = new ArrayList<>();
+
+        for(int i=1;i<=40000;i++){
+            if(isPalindrome(i)) pal.add(i);
+        }
+
+        dp = new long[pal.size()][40001];
+
+        for (long[]i : dp) Arrays.fill(i,-1);
+        
+        for(int n=0;n<=40000;n++) f(0, n, pal);
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+            int n = Integer.parseInt(br.readLine());
+
+            sb.append(f(0,n,pal)+"\n");
+        }
+ 
+        System.out.println(sb);
+    }
+}
