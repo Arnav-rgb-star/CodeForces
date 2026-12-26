@@ -227,3 +227,4 @@
 | 225 | [Is Graph Bipartite?](./LeetCode/Medium/Is%20Graph%20Bipartite%3F) | [LeetCode](https://leetcode.com/problems/is-graph-bipartite/) | Medium | 25 Dec 2026 | 05:09 pm |
 | 226 | [1673C - Palindrome Basis](./Codeforces/basic/1673C%20-%20Palindrome%20Basis) | [Codeforces](https://codeforces.com/problemset/problem/1673/C) | basic | 26 Dec 2026 | 12:13 pm |
 | 227 | [D - Alternating Path](./Codeforces/basic/D%20-%20Alternating%20Path) | [Codeforces](https://codeforces.com/contest/2204/problem/D) | basic | 26 Dec 2026 | 05:34 pm |
+| 228 | [C - Spring](./Codeforces/basic/C%20-%20Spring) | [Codeforces](https://codeforces.com/contest/2204/problem/C) | basic | 26 Dec 2026 | 05:34 pm |

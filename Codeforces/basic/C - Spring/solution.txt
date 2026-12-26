@@ -1,0 +1,40 @@
+import java.io.*;
+import java.util.*;
+
+public class spring{
+
+    static long gcd(long a,long b){
+        if(b==0) return a;
+        else return gcd(b,a%b);
+    }
+    static long lcm(long a,long b){
+        return ((a)/gcd(a,b))*b;
+    }
+    static long lcm(long a,long b,long c){
+        return lcm(a,lcm(b,c));
+    }
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+            StringTokenizer st = new StringTokenizer(br.readLine());
+
+            long a = Long.parseLong(st.nextToken());
+            long b = Long.parseLong(st.nextToken());
+            long c = Long.parseLong(st.nextToken());
+            long m = Long.parseLong(st.nextToken());
+
+            long x = 6*(m/a) - 3*(m/lcm(a,b)) - 3*(m/lcm(a,c)) + 2*(m/lcm(a,b,c)); 
+            long y = 6*(m/c) - 3*(m/lcm(a,c)) - 3*(m/lcm(b,c)) + 2*(m/lcm(a,b,c)); 
+            long z = 6*(m/b) - 3*(m/lcm(a,b)) - 3*(m/lcm(b,c)) + 2*(m/lcm(a,b,c)); 
+            
+            sb.append(x + " " + z + " " +  y + "\n");
+        }   
+ 
+        System.out.println(sb);
+    }
+}

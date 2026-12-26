@@ -1,14 +1,14 @@
 {
-  "totalSolved": 189,
+  "totalSolved": 190,
   "currentStreak": 2,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-26",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 20,
     "medium": 71,
     "hard": 12,
-    "basic": 86
+    "basic": 87
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -199,7 +199,8 @@
     "Codeforces_E_-_Price_Maximization": true,
     "LeetCode_Is_Graph_Bipartite?": true,
     "Codeforces_1673C_-_Palindrome_Basis": true,
-    "Codeforces_D_-_Alternating_Path": true
+    "Codeforces_D_-_Alternating_Path": true,
+    "Codeforces_C_-_Spring": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -267,10 +268,11 @@
     "2026-12-22": 2,
     "2026-12-23": 3,
     "2026-12-25": 2,
-    "2026-12-26": 2
+    "2026-12-26": 3
   },
   "todayProblems": [
     "1673C - Palindrome Basis",
-    "D - Alternating Path"
+    "D - Alternating Path",
+    "C - Spring"
   ]
 }
