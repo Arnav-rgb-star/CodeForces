@@ -232,3 +232,4 @@
 | 230 | [1996C - Sort](./Codeforces/basic/1996C%20-%20Sort) | [Codeforces](https://codeforces.com/problemset/problem/1996/C) | basic | 28 Dec 2026 | 12:14 pm |
 | 231 | [1020B - Badge](./Codeforces/basic/1020B%20-%20Badge) | [Codeforces](https://codeforces.com/problemset/problem/1020/B) | basic | 28 Dec 2026 | 12:14 pm |
 | 232 | [1249B2 - Books Exchange hard version](./Codeforces/basic/1249B2%20-%20Books%20Exchange%20hard%20version) | [Codeforces](https://codeforces.com/problemset/problem/1249/B2) | basic | 28 Dec 2026 | 12:56 pm |
+| 233 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 28 Dec 2026 | 03:52 pm |

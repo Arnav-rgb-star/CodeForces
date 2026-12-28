@@ -1,12 +1,12 @@
 {
-  "totalSolved": 194,
+  "totalSolved": 195,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 72,
+    "medium": 73,
     "hard": 12,
     "basic": 90
   },
@@ -204,7 +204,8 @@
     "LeetCode_Course_Schedule": true,
     "Codeforces_1996C_-_Sort": true,
     "Codeforces_1020B_-_Badge": true,
-    "Codeforces_1249B2_-_Books_Exchange_hard_version": true
+    "Codeforces_1249B2_-_Books_Exchange_hard_version": true,
+    "GeeksForGeeks_Topological_Sort": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -273,11 +274,12 @@
     "2026-12-23": 3,
     "2026-12-25": 2,
     "2026-12-26": 4,
-    "2026-12-28": 3
+    "2026-12-28": 4
   },
   "todayProblems": [
     "1996C - Sort",
     "1020B - Badge",
-    "1249B2 - Books Exchange hard version"
+    "1249B2 - Books Exchange hard version",
+    "Topological Sort"
   ]
 }
