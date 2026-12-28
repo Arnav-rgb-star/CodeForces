@@ -230,3 +230,4 @@
 | 228 | [C - Spring](./Codeforces/basic/C%20-%20Spring) | [Codeforces](https://codeforces.com/contest/2204/problem/C) | basic | 26 Dec 2026 | 05:34 pm |
 | 229 | [Course Schedule](./LeetCode/Medium/Course%20Schedule) | [LeetCode](https://leetcode.com/problems/course-schedule/) | Medium | 26 Dec 2026 | 09:37 pm |
 | 230 | [1996C - Sort](./Codeforces/basic/1996C%20-%20Sort) | [Codeforces](https://codeforces.com/problemset/problem/1996/C) | basic | 28 Dec 2026 | 12:14 pm |
+| 231 | [1020B - Badge](./Codeforces/basic/1020B%20-%20Badge) | [Codeforces](https://codeforces.com/problemset/problem/1020/B) | basic | 28 Dec 2026 | 12:14 pm |

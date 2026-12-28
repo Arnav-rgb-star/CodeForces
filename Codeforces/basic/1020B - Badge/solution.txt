@@ -1,0 +1,58 @@
+import java.io.*;
+import java.util.*;
+
+public class badge{
+
+    static boolean v[];
+    static boolean pv[];
+    static ArrayList<ArrayList<Integer>> g;
+
+
+    static int dfs(int node){
+
+        v[node] = true;
+        pv[node] = true;
+
+        for(int i:g.get(node)){
+            if(!v[i]){
+                return dfs(i);
+            }else if(pv[i]){
+                return i;
+            }
+        }
+
+        pv[node] = false;
+        return node;
+    }
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int n = Integer.parseInt(br.readLine());
+
+        int p[] = new int[n+1];
+        
+        StringTokenizer st = new StringTokenizer(br.readLine());
+        g = new ArrayList<>();
+        for(int i=1;i<=n;i++){
+            p[i] = Integer.parseInt(st.nextToken());
+            g.add(new ArrayList<>());
+        }
+        g.add(new ArrayList<>());
+
+        for(int i=1;i<=n;i++) g.get(i).add(p[i]);
+        
+        for(int i=1;i<=n;i++){
+            v = new boolean[n+1];
+            pv = new boolean[n+1];
+
+            int ans=i;
+
+            ans = dfs(i);
+            sb.append(ans + " ");
+        }
+
+        System.out.println(sb);
+    }
+}

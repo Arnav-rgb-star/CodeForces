@@ -1,14 +1,14 @@
 {
-  "totalSolved": 192,
+  "totalSolved": 193,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 20,
     "medium": 72,
     "hard": 12,
-    "basic": 88
+    "basic": 89
   },
   "syncedProblems": {
     "LeetCode_Edit_Distance": true,
@@ -202,7 +202,8 @@
     "Codeforces_D_-_Alternating_Path": true,
     "Codeforces_C_-_Spring": true,
     "LeetCode_Course_Schedule": true,
-    "Codeforces_1996C_-_Sort": true
+    "Codeforces_1996C_-_Sort": true,
+    "Codeforces_1020B_-_Badge": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -271,9 +272,10 @@
     "2026-12-23": 3,
     "2026-12-25": 2,
     "2026-12-26": 4,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "todayProblems": [
-    "1996C - Sort"
+    "1996C - Sort",
+    "1020B - Badge"
   ]
 }
