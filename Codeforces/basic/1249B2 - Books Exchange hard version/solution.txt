@@ -1,0 +1,66 @@
+import java.io.*;
+import java.util.*;
+
+public class booksExchange{
+
+    static boolean v[];
+    static ArrayList<ArrayList<Integer>> g;
+    static int ans[];
+
+    static void dfs(int node,ArrayList<Integer> cycle){
+
+        v[node] = true;
+        cycle.add(node);
+
+        for(int i:g.get(node)){
+            if(!v[i]){
+                dfs(i,cycle);
+            }
+        }
+
+        return;
+    }
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+
+            int n = Integer.parseInt(br.readLine());
+
+            int p[] = new int[n+1];
+            
+            StringTokenizer st = new StringTokenizer(br.readLine());
+            g = new ArrayList<>();
+            for(int i=1;i<=n;i++){
+                p[i] = Integer.parseInt(st.nextToken());
+                g.add(new ArrayList<>());
+            }
+            g.add(new ArrayList<>());
+
+            for(int i=1;i<=n;i++) g.get(i).add(p[i]);
+            
+            v = new boolean[n+1];
+            ans = new int[n+1];
+
+            for(int i=1;i<=n;i++){
+                if(!v[i]){
+
+                    ArrayList<Integer> cycle = new ArrayList<>();
+                    dfs(i, cycle);
+
+                    int cnt = cycle.size();
+                    for(int j:cycle) ans[j] = cnt;
+                }
+            }
+
+            for(int i=1;i<=n;i++) sb.append(ans[i]).append(" ");
+            
+            sb.append("\n");
+        }
+        System.out.println(sb);
+    }
+}
