@@ -1,12 +1,12 @@
 {
-  "totalSolved": 196,
+  "totalSolved": 197,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 20,
-    "medium": 74,
+    "medium": 75,
     "hard": 12,
     "basic": 90
   },
@@ -206,7 +206,8 @@
     "Codeforces_1020B_-_Badge": true,
     "Codeforces_1249B2_-_Books_Exchange_hard_version": true,
     "GeeksForGeeks_Topological_Sort": true,
-    "LeetCode_Find_Eventual_Safe_States": true
+    "LeetCode_Find_Eventual_Safe_States": true,
+    "LeetCode_Course_Schedule_II": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -275,13 +276,14 @@
     "2026-12-23": 3,
     "2026-12-25": 2,
     "2026-12-26": 4,
-    "2026-12-28": 5
+    "2026-12-28": 6
   },
   "todayProblems": [
     "1996C - Sort",
     "1020B - Badge",
     "1249B2 - Books Exchange hard version",
     "Topological Sort",
-    "Find Eventual Safe States"
+    "Find Eventual Safe States",
+    "Course Schedule II"
   ]
 }

@@ -234,3 +234,4 @@
 | 232 | [1249B2 - Books Exchange hard version](./Codeforces/basic/1249B2%20-%20Books%20Exchange%20hard%20version) | [Codeforces](https://codeforces.com/problemset/problem/1249/B2) | basic | 28 Dec 2026 | 12:56 pm |
 | 233 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 28 Dec 2026 | 03:52 pm |
 | 234 | [Find Eventual Safe States](./LeetCode/Medium/Find%20Eventual%20Safe%20States) | [LeetCode](https://leetcode.com/problems/find-eventual-safe-states/) | Medium | 28 Dec 2026 | 04:30 pm |
+| 235 | [Course Schedule II](./LeetCode/Medium/Course%20Schedule%20II) | [LeetCode](https://leetcode.com/problems/course-schedule-ii/) | Medium | 28 Dec 2026 | 09:04 pm |
