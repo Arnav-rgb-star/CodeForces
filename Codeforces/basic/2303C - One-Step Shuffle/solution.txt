@@ -1,0 +1,51 @@
+import java.io.*;
+import java.util.*;
+
+public class oneStep{
+
+    static long dp[][];
+    static long f(int i,int swap,long a[]){
+        if(i>=a.length) return 0;
+
+        if(dp[i][swap]!=-1) return dp[i][swap];
+        long prev = 0;
+
+        if(i>0){
+            if(swap==0) prev = a[i-1];
+            else prev = a[i-2];
+        }
+        long notSwap = ((i==0)?0:Math.abs(prev-a[i])) + f(i+1,0,a);
+
+        long Swap = Long.MAX_VALUE;
+        if(i+1 <a.length){
+
+            Swap = (i == 0?0:Math.abs(prev -a[i+1]))+ Math.abs(a[i+1]-a[i]) + f(i+2,1,a);
+        }
+        return dp[i][swap] =Math.min(Swap,notSwap);
+    }
+    public static void main(String[] args)throws IOException {
+
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        
+        int t = Integer.parseInt(br.readLine());
+
+        while(t-->0){
+            int n = Integer.parseInt(br.readLine());
+            StringTokenizer st = new StringTokenizer(br.readLine());
+
+            long a[] = new long[n];
+
+            for(int i=0;i<n;i++) a[i] = Integer.parseInt(st.nextToken());
+
+            dp = new long[n][2];
+
+            for(long i[]:dp) Arrays.fill(i,-1);
+
+            long ans = f(0,0,a);
+            sb.append(ans).append("\n");
+        }
+ 
+        System.out.println(sb);
+    }
+}
