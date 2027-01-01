@@ -236,3 +236,4 @@
 | 234 | [Find Eventual Safe States](./LeetCode/Medium/Find%20Eventual%20Safe%20States) | [LeetCode](https://leetcode.com/problems/find-eventual-safe-states/) | Medium | 28 Dec 2026 | 04:30 pm |
 | 235 | [Course Schedule II](./LeetCode/Medium/Course%20Schedule%20II) | [LeetCode](https://leetcode.com/problems/course-schedule-ii/) | Medium | 28 Dec 2026 | 09:04 pm |
 | 236 | [2303C - One-Step Shuffle](./Codeforces/basic/2303C%20-%20One-Step%20Shuffle) | [Codeforces](https://codeforces.com/problemset/problem/2303/C) | basic | 30 Dec 2026 | 12:38 pm |
+| 237 | [Minimize Maximum of Array](./LeetCode/Medium/Minimize%20Maximum%20of%20Array) | [LeetCode](https://leetcode.com/problems/minimize-maximum-of-array/) | Medium | 01 Jan 2027 | 11:00 pm |
