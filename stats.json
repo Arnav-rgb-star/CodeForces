@@ -1,13 +1,13 @@
 {
-  "totalSolved": 199,
-  "currentStreak": 1,
+  "totalSolved": 200,
+  "currentStreak": 2,
   "maxStreak": 19,
-  "lastSyncDate": "2027-01-01",
+  "lastSyncDate": "2027-01-02",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 20,
     "medium": 76,
-    "hard": 12,
+    "hard": 13,
     "basic": 91
   },
   "syncedProblems": {
@@ -209,7 +209,8 @@
     "LeetCode_Find_Eventual_Safe_States": true,
     "LeetCode_Course_Schedule_II": true,
     "Codeforces_2303C_-_One-Step_Shuffle": true,
-    "LeetCode_Minimize_Maximum_of_Array": true
+    "LeetCode_Minimize_Maximum_of_Array": true,
+    "LeetCode_Sliding_Window_Maximum": true
   },
   "activityHistory": {
     "2026-07-13": 9,
@@ -280,9 +281,10 @@
     "2026-12-26": 4,
     "2026-12-28": 6,
     "2026-12-30": 1,
-    "2027-01-01": 1
+    "2027-01-01": 1,
+    "2027-01-02": 1
   },
   "todayProblems": [
-    "Minimize Maximum of Array"
+    "Sliding Window Maximum"
   ]
 }

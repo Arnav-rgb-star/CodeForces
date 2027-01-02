@@ -237,3 +237,4 @@
 | 235 | [Course Schedule II](./LeetCode/Medium/Course%20Schedule%20II) | [LeetCode](https://leetcode.com/problems/course-schedule-ii/) | Medium | 28 Dec 2026 | 09:04 pm |
 | 236 | [2303C - One-Step Shuffle](./Codeforces/basic/2303C%20-%20One-Step%20Shuffle) | [Codeforces](https://codeforces.com/problemset/problem/2303/C) | basic | 30 Dec 2026 | 12:38 pm |
 | 237 | [Minimize Maximum of Array](./LeetCode/Medium/Minimize%20Maximum%20of%20Array) | [LeetCode](https://leetcode.com/problems/minimize-maximum-of-array/) | Medium | 01 Jan 2027 | 11:00 pm |
+| 238 | [Sliding Window Maximum](./LeetCode/Hard/Sliding%20Window%20Maximum) | [LeetCode](https://leetcode.com/problems/sliding-window-maximum/) | Hard | 02 Jan 2027 | 01:37 pm |
